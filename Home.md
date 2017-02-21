@@ -38,7 +38,7 @@ Now you will have errors when visiting the site. It's because wagtail create pag
 
 Let's fix it:
 
-visit: `http://127.0.0.1:8000/django-admin/wagtailcore/page/`
+visit: http://127.0.0.1:8000/django-admin/wagtailcore/page/
 
 You can connect with user **admin** and pass **admin**
 

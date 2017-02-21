@@ -50,4 +50,5 @@ blog: Blog
 
 league: full width page
 
-
+Now the website should work.
+You can visit the forum at http://127.0.0.1:8000/forum and run the scraper manually at http://127.0.0.1:8000/league/scraper/

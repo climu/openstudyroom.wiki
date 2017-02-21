@@ -18,7 +18,7 @@ install depedency: `pip install -r requirements.txt`
 
 Edit **manage.py** file to change **dev** to **local**. The line should look like this:
 
-`os.environ.setdefault("DJANGO_SETTINGS_MODULE", "openstudyroom.settings.**local**")`
+os.environ.setdefault("DJANGO_SETTINGS_MODULE", "openstudyroom.settings.**local**")
 
 run migrations and migrate:
 

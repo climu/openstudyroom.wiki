@@ -10,6 +10,8 @@ go inside: `cd osr/`
 
 create a virtual environment: `virtualenv -p python3 venv`
 
+activate it: `source venv/bin/activate`
+
 clone the git repo: `git clone https://github.com/climu/openstudyroom.git`
 
 go to project folder: `cd openstudyroom/`

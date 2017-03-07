@@ -16,6 +16,8 @@ clone the git repo: `git clone https://github.com/climu/openstudyroom.git`
 
 go to project folder: `cd openstudyroom/`
 
+change branch to dev: 'git checkout dev'
+
 install depedency: `pip install -r requirements.txt`
 
 Edit **manage.py** file to change **dev** to **local**. The line should look like this:

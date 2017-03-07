@@ -16,7 +16,7 @@ clone the git repo: `git clone https://github.com/climu/openstudyroom.git`
 
 go to project folder: `cd openstudyroom/`
 
-change branch to dev: 'git checkout dev'
+change branch to dev: `git checkout dev`
 
 install depedency: `pip install -r requirements.txt`
 

@@ -1,3 +1,6 @@
+# This how to is not working
+It was, but I didn't updated it for months and I think some updates have been made. Working on it.
+
 # How to set up local deployment:
 
 Tested on Ubuntu 14.04 with python 3.4

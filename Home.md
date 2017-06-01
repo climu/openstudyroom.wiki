@@ -4,4 +4,4 @@ Any help is really appreciated. If you consider helping, know that the OSR membe
 
 First thing to do is deploy the website locally following [this tutorial](https://github.com/climu/openstudyroom/wiki/How-to-set-up-local-deployment).
 
-Then you can start looking at the [coding roadmap](https://github.com/climu/openstudyroom/wiki/Coding-Roadmap) and pickup something you would like to do.
+Then you can start looking at the [coding roadmap](https://github.com/climu/openstudyroom/wiki/Coding-Roadmap) and and pick up something you would like to do.

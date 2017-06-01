@@ -3,16 +3,16 @@ I separate the work in 2 parts:
 * **Side work**: Some website improvement that I can't work on at the moment. It can be implemented any-time and you can start working on that if you want.
 
 # TODO:
- 
-Link leagues: a game could count for multiple leagues
-Create a method that get the list of players a user can play with
-Create game planning tool
-Check kgs online status
-Write a 'I want to play' button
+
+* [Link leagues](https://github.com/climu/openstudyroom/issues/65): a game could count for multiple leagues
+* Create a method that get the list of players a user can play with
+* Create [game planning tool](https://github.com/climu/openstudyroom/issues/66)
+* [Check kgs online status](https://github.com/climu/openstudyroom/issues/20)
+* Write a 'I want to play' button
  
 # Side work that will help
-Custom markdown parser in the forum to display a goban
-Sanitize our templates
-Build a library of go content (videos, sgf, tsumego).
-Allow us to host bracket tournaments
-Create a reviewing tool. Something like Gokibitz
+* [Custom markdown parser in the forum](https://github.com/climu/openstudyroom/issues/21) to display a goban
+* [Sanitize our templates](https://github.com/climu/openstudyroom/issues/27) and [https://github.com/climu/openstudyroom/issues/52](better css) for look and feel.
+* Build a library of go content (videos, sgf, tsumego).
+* Allow us to [host bracket tournaments](https://github.com/climu/openstudyroom/issues/32)
+* Create a reviewing tool. Something like Gokibitz

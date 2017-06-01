@@ -12,7 +12,7 @@ I separate the work in 2 parts:
  
 # Side work that will help
 * [Custom markdown parser in the forum](https://github.com/climu/openstudyroom/issues/21) to display a goban
-* [Sanitize our templates](https://github.com/climu/openstudyroom/issues/27) and [https://github.com/climu/openstudyroom/issues/52](better css) for look and feel.
+* [Sanitize our templates](https://github.com/climu/openstudyroom/issues/27) and [better css](https://github.com/climu/openstudyroom/issues/52) for look and feel.
 * Build a library of go content (videos, sgf, tsumego).
 * Allow us to [host bracket tournaments](https://github.com/climu/openstudyroom/issues/32)
 * Create a reviewing tool. Something like Gokibitz

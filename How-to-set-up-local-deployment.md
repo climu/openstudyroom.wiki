@@ -1,8 +1,10 @@
 # How to set up local deployment:
 
-Tested on Ubuntu 14.04 with python 3.4 and Archlinux
+Tested on Ubuntu 14.04 with python 3.4, Ubuntu 16.04 and Python 3.5, and Archlinux.
 
 Be sure you have git installed. If not, run `sudo apt-get install git-core`
+
+You also need virtualenv installed.
 
 create a working directory: `mkdir osr`
 

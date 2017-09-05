@@ -2,7 +2,7 @@
 
 Tested on Ubuntu 14.04 with Python 3.4, Ubuntu 16.04 and Python 3.5, and Archlinux.
 
-Be sure you have git installed. If not, run `sudo apt-get install git-core`
+Be sure you have git and python3-dev installed. If not, run `sudo apt-get install git-core python3-dev`
 
 You also need virtualenv installed.
 

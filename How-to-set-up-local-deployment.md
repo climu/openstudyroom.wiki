@@ -2,7 +2,9 @@
 
 Tested on Ubuntu 14.04 with Python 3.4, Ubuntu 16.04 and Python 3.5, and Archlinux.
 
-Be sure you have git and python3-dev and libpq-dev installed. If not, run `sudo apt-get install git-core python3-dev libpq-dev`
+Updated and tested the 12 September 2017.
+
+Be sure you have git and python3-dev and libpq-dev installed. If not, run ```sudo apt-get install git-core python3-dev libpq-dev```
 
 You also need virtualenv installed.
 

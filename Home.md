@@ -7,4 +7,5 @@ First thing to do is deploy the website locally following [this tutorial](https:
 Then you can start looking at the [coding roadmap](https://github.com/climu/openstudyroom/wiki/Coding-Roadmap) and and pick up something you would like to do.
 
 Please test that your commit pass pylint with running test before commit/PR:
+
  `pylint community fixtures fullcalendar home league openstudyroom search wgo manage.py`

@@ -24,8 +24,8 @@ change branch to dev: `git checkout dev`
 
 install depedency: `pip install -r requirements.txt`
 
-remove all migrations folders:
-`rm -r league/migrations & rm -r home/migrations & rm -r fullcalendar/migrations & rm -r community/migrations`
+empty all migrations folders:
+`find community/migrations/ home/migrations/ fullcalendar/migrations league/migrations ! -name '__init__.py' -type f -exec rm -f {} +`
 
 run migrations and migrate:
 

@@ -18,7 +18,7 @@ create a virtual environment: `virtualenv -p python3 venv`
 
 activate it: `source venv/bin/activate`
 
-clone your git repo: `git clone https://github.com/**YOURUSERNAME**/openstudyroom.git`
+clone your git repo: `git clone https://github.com/YOURUSERNAME/openstudyroom.git`
 
 go to project folder: `cd openstudyroom/`
 

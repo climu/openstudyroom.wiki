@@ -1,5 +1,3 @@
-This thing is not up to date. Contact climu if you want to help
-
 Here is our plan for OSR website.
 If you feel like helping in one thing, just answer in the github issue and I will assign you.
 

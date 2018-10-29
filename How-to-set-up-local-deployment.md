@@ -26,6 +26,8 @@ change branch to dev: `git checkout dev`
 
 install depedency: `pip install -r requirements.txt`
 
+Rename machina local folder to fix the [url issue](https://github.com/climu/openstudyroom/issues/267). Mind the python version: `mv ../venv/lib/python3.?/site-packages/machina/locale/ ../venv/lib/python3.?/site-packages/machina/locale.back/`
+
 run migrations and migrate:
 
 `./manage.py makemigrations`

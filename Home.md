@@ -1,5 +1,3 @@
-Welcome to OSR website!
-
 ## OSR?
 Yes, the [Open Study Room](https://openstudyroom.org/)!
 

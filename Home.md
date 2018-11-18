@@ -1,9 +1,14 @@
-OSR have plenty of ideas to create a great online place to study and play go.
+Welcome to OSR website!
 
-Any help is really appreciated. If you consider helping, know that the OSR members will certainly be grateful and will be happy to offer go lesson.
+## OSR?
+Yes, the [Open Study Room](https://openstudyroom.org/)!
 
-First thing to do is deploy the website locally following [this tutorial](https://github.com/climu/openstudyroom/wiki/How-to-set-up-local-deployment).
+A community of go player who shares, builds and organizes knowledge, opportunities and resources for learning, studying and playing Go online as part of a thriving worldwide community.
 
-Please test that your commit pass pylint with running test before commit/PR:
+## Want to help us ?
+Thanks!
 
- `pylint community fixtures fullcalendar home league openstudyroom search wgo manage.py`
+You should take a look at our [contributing guidelines](https://github.com/climu/openstudyroom/blob/master/CONTRIBUTING.md)
+
+##Want to use OSR website for your go community?
+Cool! You should take a look at [this page](https://github.com/climu/openstudyroom/wiki/Production-update-list).

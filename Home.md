@@ -8,5 +8,5 @@ Thanks!
 
 You should take a look at our [contributing guidelines](https://github.com/climu/openstudyroom/blob/master/CONTRIBUTING.md)
 
-##Want to use OSR website for your go community?
+## Want to use OSR website for your go community?
 Cool! You should take a look at [this page](https://github.com/climu/openstudyroom/wiki/Production-update-list).

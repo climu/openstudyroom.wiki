@@ -1,4 +1,6 @@
-If you are considering Putting a copy of OSR website on production there are a few things you might like to change.
+You are considering using a copy of OSR website on production to manage your (online) go community? That's great!
+
+There are few things you might like to change.
 
 This list is here to help you do so.
 

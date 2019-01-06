@@ -20,7 +20,9 @@ You need to mark the strings you want to be translated as follow:
 - using [trans template tag](https://docs.djangoproject.com/en/2.1/topics/i18n/translation/#trans-template-tag) like that: `{% trans "string" %}`. Those shouldn't contain any template variable.
 - using [blocktrans template tag](https://docs.djangoproject.com/en/2.1/topics/i18n/translation/#blocktrans-template-tag) like that: `{% blocktrans %} a long string with a {{variable}} in it {% endblocktrans %}`
 
-Be sure that `i18n` tags are loaded on this template with `{% load other_tags i18n %}`
+Be sure that `i18n` tags are loaded on this template with `{% load other_tags i18n %}` at the beginning of the file.
+
+Please edit or PR such changes in our "localisation" branch. Don't worry we will proof read your edit and they won't be on production automatically.
 
 Note: you can add [comments](https://docs.djangoproject.com/en/2.1/topics/i18n/translation/#comments-for-translators-in-templates) for the translators: `{% comment %}Translators: some comments helping translators{% endcomment %}`. Those comments will not appear in the html but will be available for translators.
 

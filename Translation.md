@@ -1,7 +1,7 @@
 OSR is an international community and there is a collective effort to translate the website.
 
 There are two areas that needs works:
-1. marking strings to be translated in our template.
+1. marking strings to be translated in our templates.
 2. translate the strings.
 
 

@@ -8,7 +8,15 @@ There are two areas that needs works:
 ## 1. Marking the strings
 Our HTML are rendered from django templates located in the `/templates/` folders of our apps.
 
-You need to mark the strings you want to be translated using django 
+Here are quick links to our templates folders:
+
+* [leagues](https://github.com/climu/openstudyroom/tree/localisation/league/templates)
+* [communities](https://github.com/climu/openstudyroom/tree/localisation/community/templates/community)
+* [tournament](https://github.com/climu/openstudyroom/tree/localisation/tournament/templates/tournament)
+* [calendar](https://github.com/climu/openstudyroom/tree/localisation/fullcalendar/templates/fullcalendar)
+* [main folder](https://github.com/climu/openstudyroom/tree/localisation/openstudyroom/templates)
+
+You need to mark the strings you want to be translated as follow:
 - using [trans template tag](https://docs.djangoproject.com/en/2.1/topics/i18n/translation/#trans-template-tag) like that: `{% trans "string" %}`. Those shouldn't contain any template variable.
 - using [blocktrans template tag](https://docs.djangoproject.com/en/2.1/topics/i18n/translation/#blocktrans-template-tag) like that: `{% blocktrans %} a long string with a {{variable}} in it {% endblocktrans %}`
 

@@ -18,7 +18,7 @@ Here are quick links to our templates folders:
 
 You need to mark the strings you want to be translated as follow:
 - using [trans template tag](https://docs.djangoproject.com/en/2.1/topics/i18n/translation/#trans-template-tag) like that: `{% trans "string" %}`. Those shouldn't contain any template variable.
-- using [blocktrans template tag](https://docs.djangoproject.com/en/2.1/topics/i18n/translation/#blocktrans-template-tag) like that: `{% blocktrans %} a long string with a {{variable}} in it {% endblocktrans %}`
+- using [blocktrans template tag](https://docs.djangoproject.com/en/2.1/topics/i18n/translation/#blocktrans-template-tag) like that: `{% blocktrans with variable=a_thing %} a long string with a {{variable}} in it {% endblocktrans %}`
 
 Be sure that `i18n` tags are loaded on this template with `{% load other_tags i18n %}` at the beginning of the file.
 

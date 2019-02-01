@@ -1,5 +1,11 @@
-# How to set up local deployment:
+# How to set up local deployment
 
+## Via docker
+```bash
+./docker.sh
+```
+
+## Manually
 Tested on Ubuntu 14.04 with Python 3.4, Ubuntu 16.04 and Python 3.5, and Archlinux.
 
 Updated and tested the 12 September 2017.

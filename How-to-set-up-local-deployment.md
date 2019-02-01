@@ -1,5 +1,3 @@
-# How to set up local deployment
-
 ## Via docker
 ```bash
 ./docker.sh
